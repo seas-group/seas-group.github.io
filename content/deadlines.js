@@ -4,7 +4,7 @@
  * from https://github.com/se-deadlines/se-deadlines.github.io.
  * To change conferences or add deadlines by hand, edit scripts/deadline_sources.json.
  */
-var SEAS_DEADLINES_UPDATED = "2026-11-12";
+var SEAS_DEADLINES_UPDATED = "2026-12-02";
 var SEAS_DEADLINES = [
   {
     "conf": "ISSTA",
@@ -25,6 +25,15 @@ var SEAS_DEADLINES = [
     "place": ""
   },
   {
+    "conf": "ASE",
+    "edition": "ASE 2027",
+    "what": "Research Paper Track",
+    "date": "2027-03-10",
+    "url": "https://conf.researchr.org/track/ase-2027/ase-2027-research-track",
+    "note": "Mandatory abstract deadline on March 4, 2027.",
+    "place": "El Paso, Texas, United States"
+  },
+  {
     "conf": "ECSA",
     "edition": "ECSA 2027",
     "what": "Research papers: abstract submission (mandatory)",
@@ -41,20 +50,21 @@ var SEAS_DEADLINES = [
     "url": "https://conf.researchr.org/dates/ecsa-2027",
     "note": "",
     "place": ""
+  },
+  {
+    "conf": "ICSE",
+    "edition": "ICSE 2028",
+    "what": "Research Track",
+    "date": "2027-07-02",
+    "url": "https://conf.researchr.org/track/icse-2028/icse-2028-papers",
+    "note": "Mandatory abstract deadline on June 24, 2027. Reciprocal reviewing is required, with details in the submission instructions.",
+    "place": "Hawaii, USA"
   }
 ];
 var SEAS_DEADLINES_PENDING = [
   {
-    "conf": "ICSE",
-    "url": "https://conf.researchr.org/series/icse"
-  },
-  {
     "conf": "FSE",
     "url": "https://conf.researchr.org/series/fse"
-  },
-  {
-    "conf": "ASE",
-    "url": "https://conf.researchr.org/series/ase"
   },
   {
     "conf": "ESEM",
