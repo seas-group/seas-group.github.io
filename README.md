@@ -8,8 +8,9 @@ Colors and fonts are CSS variables at the top of `assets/css/style.css`.
 
 ## Editing content
 
-All content lives in plain text files in `content/` – no build step, no database.
-Edit them directly on GitHub (pencil icon) and the site updates within a minute.
+Edit the plain text files in `content/` directly on GitHub using the pencil icon.
+The Pages workflow turns them into homepage HTML so visitors and crawlers can read the group’s
+research, member profiles and publications without JavaScript.
 
 | What                         | File                      |
 |------------------------------|---------------------------|
@@ -38,7 +39,11 @@ does not cover, edit `scripts/deadline_sources.json`.
 
 ## Preview locally
 
+After editing content, regenerate the homepage with Node.js before starting the local server.
+The `<!-- render:... -->` blocks in `index.html` are generated from `content/` on every deploy.
+
 ```bash
+node scripts/render_homepage.js
 python -m http.server 8765
 ```
 

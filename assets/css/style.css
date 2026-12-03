@@ -121,6 +121,16 @@ p { margin: 0 0 1em; }
 }
 @media (max-width: 420px) { .nav-cta .btn-primary { display: none; } }
 
+html.no-js { scroll-padding-top: 100px; }
+@media (max-width: 900px) {
+  html.no-js { scroll-padding-top: 0; }
+  .no-js .site-header { position: static; }
+  .no-js .nav { flex-wrap: wrap; height: auto; gap: 12px; padding-block: 12px; }
+  .no-js .nav-links { display: flex; flex: 0 0 100%; flex-wrap: wrap; order: 1; gap: 8px 18px; }
+  .no-js .nav-cta .btn-primary { display: inline-flex; }
+  .no-js .menu-toggle { display: none; }
+}
+
 /* Hero */
 .hero { position: relative; padding: clamp(64px, 9vw, 110px) 0 40px; text-align: center; overflow: hidden; }
 .hero-bg { position: absolute; inset: 0; pointer-events: none; z-index: -1; }

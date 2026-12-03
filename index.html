@@ -110,7 +110,11 @@
       <div class="container">
         <a class="pill" href="https://www.sciencedirect.com/journal/information-and-software-technology"><b>EiC</b> Miroslaw Staron edits Information and Software Technology &rarr;</a>
         <h1 id="hero-title">Software engineering for <span class="gradient-text">automotive &amp; embedded systems</span></h1>
-        <p class="lead" id="hero-lead"></p>
+        <p class="lead" id="hero-lead">
+          <!-- render:hero-lead -->
+          We develop methods and tools that help industry build <strong>trustworthy, AI-enabled software</strong> for cars, telecom and other embedded systems &mdash; working side by side with our industrial partners.
+          <!-- /render:hero-lead -->
+        </p>
         <div class="hero-actions">
           <a class="btn btn-primary btn-lg" href="#research">Our research
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -139,14 +143,68 @@
           <h2 id="research-title">The problems we work on</h2>
           <p>Four themes, each grounded in problems we study together with our industrial partners.</p>
         </div>
-        <div class="features-grid" id="research-grid"></div>
+        <div class="features-grid" id="research-grid">
+          <!-- render:research-grid -->
+          <article class="card wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16h6"/></svg></div>
+            <h3>AI agents for software engineering</h3>
+            <p>How LLMs and multi-agent systems can design, write, repair and review software in industrial settings.</p>
+            <ul class="problems">
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Making LLM-generated code follow software design patterns and architecture</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Compiler- and tool-guided program repair with LLM agents</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Conversational patterns and collaboration in multi-agent programming</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Roadmaps for becoming an AI-first software organization</span></li>
+            </ul>
+          </article>
+          <article class="card wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16V12l2-5h10l2 5v4M3 16h18v2H3zM7 19v1M17 19v1M8 13h.01M16 13h.01"/></svg></div>
+            <h3>Automotive software architecture &amp; security</h3>
+            <p>Architectures for software-defined vehicles and the vulnerabilities that come with them.</p>
+            <ul class="problems">
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>AUTOSAR Classic and Adaptive Platform in industrial practice</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Complexity, variant management and maintainability of embedded software</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mapping and handling software vulnerabilities in connected vehicles</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Agentic workflows for vulnerability detection and fixing</span></li>
+            </ul>
+          </article>
+          <article class="card wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></div>
+            <h3>Data quality for machine learning</h3>
+            <p>Making ML-based perception and analytics systems trustworthy by engineering the data they learn from.</p>
+            <ul class="problems">
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Detecting train–test data leakage in automotive image datasets</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Noise handling in data used for build and code-review prediction</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Evaluating retrieval-augmented generation (RAG) systems</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>LLM-based retrieval of autonomous-driving log data</span></li>
+            </ul>
+          </article>
+          <article class="card wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M7 15l4-4 3 3 5-6"/></svg></div>
+            <h3>Measurement, CI/CD &amp; quality</h3>
+            <p>Software measurement programs, dashboards and continuous integration that scale in large organizations.</p>
+            <ul class="problems">
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Balancing cost and quality assurance in industrial CI/CD</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Feedback-driven quality control for safety-critical software</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Self-managing measurement systems and data-quality automation</span></li>
+              <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>AI agents for requirements compliance checking</span></li>
+            </ul>
+          </article>
+          <!-- /render:research-grid -->
+        </div>
       </div>
     </section>
 
     <!-- Stats (numbers are in content/stats.js) -->
     <section aria-label="SEAS in numbers">
       <div class="container">
-        <div class="stats reveal" id="stats"></div>
+        <div class="stats reveal" id="stats">
+          <!-- render:stats -->
+          <div class="stat"><strong data-count="9" data-suffix="">9</strong><span>Researchers</span></div>
+          <div class="stat"><strong data-count="40" data-suffix="+">40+</strong><span>Publications 2025–2026</span></div>
+          <div class="stat"><strong data-count="5" data-suffix="">5</strong><span>Books</span></div>
+          <div class="stat"><strong data-count="2" data-suffix="">2</strong><span>Universities</span></div>
+          <!-- /render:stats -->
+        </div>
       </div>
     </section>
 
@@ -173,7 +231,114 @@
           <h2 id="people-title">Meet the group</h2>
           <p>Researchers and PhD students at Chalmers and the University of Gothenburg.</p>
         </div>
-        <div class="people-grid" id="people-grid"></div>
+        <div class="people-grid" id="people-grid">
+          <!-- render:people-grid -->
+          <article class="card person reveal">
+            <img src="images/people/miroslaw.jpg" alt="Miroslaw Staron" loading="lazy">
+            <div class="body">
+              <h3>Miroslaw Staron</h3>
+              <div class="role">Professor in Software Engineering &middot; Group leader</div>
+              <p>Miroslaw Staron is Professor in Software Engineering at the Department of Computer Science and Engineering, University of Gothenburg and Chalmers University of Technology. His research covers software design, AI engineering, automotive, telecommunication and medical software engineering, and software measurement. He is Editor-in-Chief of <a href="https://www.sciencedirect.com/journal/information-and-software-technology">Information and Software Technology</a> and author of books including <em>Engineering Generative AI-Based Software</em>, <em>Machine Learning Infrastructure and Best Practices for Software Engineers</em>, <em>Automotive Software Architectures</em> and <em>Action Research in Software Engineering</em>.</p>
+              <div class="chips">
+                <a class="chip" href="https://www.gu.se/en/about/find-staff/miroslawstaron">University of Gothenburg</a>
+                <a class="chip" href="https://www.chalmers.se/en/persons/miroslaw/">Chalmers</a>
+                <a class="chip" href="https://www.staron.nu">Website</a>
+                <a class="chip" href="https://scholar.google.com/citations?user=oMZ1ucgAAAAJ">Google Scholar</a>
+              </div>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img src="images/people/farnaz.jpg" alt="Farnaz Fotrousi" loading="lazy">
+            <div class="body">
+              <h3>Farnaz Fotrousi</h3>
+              <div class="role">Assistant Professor in Software Engineering</div>
+              <p>Farnaz Fotrousi is an Assistant Professor in Software Engineering at Chalmers University of Technology and the University of Gothenburg. Her research interests include requirements engineering, user feedback, software ethics and continuous software evolution, with a particular interest in using conversational and agentic AI for requirements elicitation and analysis and to guide evidence-based software changes. Drawing on several years of industry experience, she pursues applied research that addresses practical software engineering challenges. She is an experienced educator and supervisor with a strong record of service to the research community through conference and workshop organisation, programme committee membership and journal reviewing.</p>
+              <div class="chips">
+                <a class="chip" href="https://www.gu.se/en/about/find-staff/farnazfotrousi">University of Gothenburg</a>
+                <a class="chip" href="https://www.chalmers.se/en/persons/fotrousi/">Chalmers</a>
+                <a class="chip" href="https://www.farnazfotrousi.com/">Website</a>
+              </div>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img src="images/people/srijita.jpg" alt="Srijita Basu" loading="lazy">
+            <div class="body">
+              <h3>Srijita Basu</h3>
+              <div class="role">Postdoctoral Researcher</div>
+              <p>Srijita Basu is a Postdoctoral Researcher in the Software Engineering Unit at Chalmers University of Technology and the University of Gothenburg, Sweden. Her research interests include Agentic AI, Software Engineering, Cybersecurity, Automotive Software, Cloud Computing and Blockchain. She received her PhD in 2023 from the Indian Institute of Information Technology Kalyani. Her current work investigates the use of large language models for software vulnerability detection and correction. She also studies interactions between AI agents, analyzing multi-agent collaboration patterns and formulating metrics to systematically characterize and evaluate agent interactions and behavior.</p>
+              <div class="chips">
+                <a class="chip" href="https://www.gu.se/en/about/find-staff/srijitabasu">University of Gothenburg</a>
+                <a class="chip" href="https://www.chalmers.se/en/persons/srijita/">Chalmers</a>
+              </div>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img src="images/people/wilhelm.jpg" alt="Wilhelm Meding" loading="lazy">
+            <div class="body">
+              <h3>Wilhelm Meding</h3>
+              <div class="role">System Manager, Researcher</div>
+              <p>Wilhelm Meding is a seasoned systems manager and researcher with 26 years at Ericsson and deep expertise in software and systems engineering. He has led cross-functional teams, defined requirements for high-performance systems and delivered trustworthy analytics and dashboards. His work applies AI to software engineering: data-quality automation, self-managing measurement systems and AI agents for requirements compliance. He has authored around 70 publications.</p>
+              <div class="chips">
+                <a class="chip" href="https://research.chalmers.se/en/person/medingw">Chalmers</a>
+              </div>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img src="images/people/simin.jpg" alt="Simin Sun" loading="lazy">
+            <div class="body">
+              <h3>Simin Sun</h3>
+              <div class="role">PhD student</div>
+              <p>Simin Sun earned her master's degree in Computer Science and Engineering from Eindhoven University of Technology in 2023 and is pursuing a PhD in Software Engineering at Chalmers and the University of Gothenburg. With over five years of industry experience, her research focuses on AI for software engineering, using LLM-based methods and tools to improve engineering workflows and developers' experience.</p>
+              <div class="chips">
+                <a class="chip" href="https://www.gu.se/en/about/find-staff/siminsun">University of Gothenburg</a>
+                <a class="chip" href="https://www.chalmers.se/en/persons/siminsu/">Chalmers</a>
+              </div>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img src="images/people/viktor.jpg" alt="Viktor Kjellberg" loading="lazy">
+            <div class="body">
+              <h3>Viktor Kjellberg</h3>
+              <div class="role">PhD student</div>
+              <p>Viktor Kjellberg's research focuses on design-optimized software creation, code repair and the effect of AI in industry. He studies LLMs in software engineering, including compiler-guided repair, making LLMs align with design patterns and LLM-based code generation, as well as the adoption of LLM-based agents in industrial software development.</p>
+              <div class="chips">
+                <a class="chip" href="https://www.gu.se/en/about/find-staff/viktorkjellberg">University of Gothenburg</a>
+                <a class="chip" href="https://www.chalmers.se/personer/viktorkj/">Chalmers</a>
+              </div>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img src="images/people/babu.jpg" alt="Md Abu Ahammed Babu" loading="lazy">
+            <div class="body">
+              <h3>Md Abu Ahammed Babu</h3>
+              <div class="role">Industrial PhD student</div>
+              <p>Md Abu Ahammed Babu is an industrial PhD researcher at Volvo Cars and the University of Gothenburg, working at the intersection of Software Engineering, Machine Learning and Computer Vision, with a particular focus on camera-based perception systems for autonomous driving. The research covers how training data influences the development and evaluation of deep neural networks (DNNs) and perception models, considering issues such as data leakage, training data coverage and data diversity across different driving contexts. A current focus is developing methods and practical guidelines for assessing and improving training datasets used in automotive perception systems.</p>
+              <div class="chips">
+                <a class="chip" href="https://www.chalmers.se/en/persons/ahammed/">Chalmers</a>
+              </div>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img src="images/people/bengt.jpg" alt="Bengt Haraldsson" loading="lazy">
+            <div class="body">
+              <h3>Bengt Haraldsson</h3>
+              <div class="role">Industrial PhD student</div>
+              <p>Bengt Haraldsson is an industrial PhD student at Chalmers University of Technology and the University of Gothenburg. He is employed by TRATON Group R&amp;D, a development organization within Volkswagen responsible for developing modular solutions for Scania, MAN, International and VW Truck &amp; Bus. His research focuses on complexity, maintainability and flexibility, for both human and LLM-based developers, with the aim of increasing the success rate of large-scale software projects.</p>
+              <div class="chips">
+                <a class="chip" href="https://www.chalmers.se/en/persons/bengthar/">Chalmers</a>
+              </div>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img src="images/people/jenifa.jpg" alt="Jenifa Mariyanayagam" loading="lazy">
+            <div class="body">
+              <h3>Jenifa Mariyanayagam</h3>
+              <div class="role">PhD student</div>
+              <p>Jenifa Mariyanayagam is a PhD student in the Software Engineering division at the University of Gothenburg. She holds an MSc in Software Engineering and Technology from Chalmers and a bachelor's degree in computer science and engineering from Anna University, India. Her earlier work focused on evaluating retrieval-augmented generation systems, comparing retrieval strategies and their effect on answer quality.</p>
+            </div>
+          </article>
+          <!-- /render:people-grid -->
+        </div>
       </div>
     </section>
 
@@ -184,7 +349,44 @@
           <span class="eyebrow">News &amp; events</span>
           <h2 id="news-title">What's new</h2>
         </div>
-        <div class="quotes" id="news-list"></div>
+        <div class="quotes" id="news-list">
+          <!-- render:news-list -->
+          <figure class="quote reveal">
+            <span class="date">November 2026</span>
+            <h3>New SEAS group website</h3>
+            <p>Welcome to the new home of the Software Engineering for Automotive and Embedded Systems (SEAS) group at Chalmers and the University of Gothenburg.</p>
+          </figure>
+          <figure class="quote reveal">
+            <span class="date">2026</span>
+            <h3>Paper at ESEM 2026</h3>
+            <p>Simin Sun and co-authors present an action-research study on nightly, feedback-driven quality control in safety-critical autonomous-driving software.</p>
+            <a class="more" href="https://doi.org/10.4230/LIPIcs.ESEM.2026.81">Read more &rarr;</a>
+          </figure>
+          <figure class="quote reveal">
+            <span class="date">2026</span>
+            <h3>Three papers at SEAA 2026</h3>
+            <p>Our work on role-based agentic architectures for vulnerability handling, cross-language clone detection with LLMs, and barriers to AI coding assistant adoption appears at Euromicro SEAA 2026.</p>
+            <a class="more" href="https://doi.org/10.1007/978-3-032-36587-3_30">Read more &rarr;</a>
+          </figure>
+          <figure class="quote reveal">
+            <span class="date">2026</span>
+            <h3>Papers at ICSA, CAIN and IV 2026</h3>
+            <p>New results on the AUTOSAR Adaptive Platform (ICSA), data leakage in automotive perception (CAIN) and train–test leakage in automotive image datasets (IV).</p>
+          </figure>
+          <figure class="quote reveal">
+            <span class="date">2026</span>
+            <h3>Multi-agent programming at AIware '26 and PROMISE '26</h3>
+            <p>The whole group co-authored a study of conversational patterns between LLM agents; Viktor Kjellberg presents strategies for guiding LLMs to use design patterns.</p>
+            <a class="more" href="https://doi.org/10.1145/3805760.3814914">Read more &rarr;</a>
+          </figure>
+          <figure class="quote reveal">
+            <span class="date">March 2026</span>
+            <h3>Two papers at SANER 2026</h3>
+            <p>Agentic pipelines in embedded software engineering, and the impact of giving an LLM access to a compiler.</p>
+            <a class="more" href="https://doi.org/10.1109/SANER67736.2026.00021">Read more &rarr;</a>
+          </figure>
+          <!-- /render:news-list -->
+        </div>
       </div>
     </section>
 
@@ -196,15 +398,92 @@
             <span class="eyebrow">Publications</span>
             <h2 id="pubs-title">Recent papers</h2>
             <p>Our most recent publications. Click a title to see the authors and the link.</p>
-            <div id="pubs-more"></div>
+            <div id="pubs-more">
+              <!-- render:pubs-more -->
+              <a class="btn btn-primary" href="https://miroslawstaron.github.io/pubs.html">Full 2025–2026 list</a>
+              <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=oMZ1ucgAAAAJ">Google Scholar</a>
+              <a class="btn btn-ghost" href="https://research.chalmers.se/en/person/miroslaw">Chalmers research portal</a>
+              <!-- /render:pubs-more -->
+            </div>
           </div>
-          <div class="faq-list reveal" id="pubs-list"></div>
+          <div class="faq-list reveal" id="pubs-list">
+            <!-- render:pubs-list -->
+            <details class="faq-item">
+              <summary><span class="t">A Nightly Feedback-Driven Strategy for Quality Control in Safety-Critical Software Development</span><span class="venue">ESEM 2026</span></summary>
+              <div class="answer">S. Sun, P. Nemeth, S. Johansson, T. Wiik, D. Friberg, F. Fotrousi, M. Staron (2026). <a href="https://doi.org/10.4230/LIPIcs.ESEM.2026.81">Read the paper &rarr;</a></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="t">Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development</span><span class="venue">arXiv preprint</span></summary>
+              <div class="answer">V. Kjellberg, S. Basu, S. Sun, F. Fotrousi, M. Staron (2026). <a href="https://arxiv.org/abs/2609.30863">Read the paper &rarr;</a></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="t">Security in a Workflow: Exploring Role-Based Agentic Architectures for Vulnerability Handling</span><span class="venue">SEAA 2026</span></summary>
+              <div class="answer">S. Basu, M. Staron (2026). <a href="https://doi.org/10.1007/978-3-032-36587-3_30">Read the paper &rarr;</a></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="t">Understanding Conversational Patterns in Multi-agent Programming: A Case Study on Fibonacci Game Development</span><span class="venue">AIware '26</span></summary>
+              <div class="answer">S. Basu, V. Kjellberg, S. Sun, B. Haraldsson, M. A. A. Babu, W. Meding, F. Fotrousi, M. Staron (2026). <a href="https://doi.org/10.1145/3805760.3814914">Read the paper &rarr;</a></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="t">Strategies for Guiding LLMs to Use Software Design Patterns: A Case of Singleton</span><span class="venue">PROMISE '26</span></summary>
+              <div class="answer">V. Kjellberg, F. Fotrousi, M. Staron (2026). <a href="https://doi.org/10.1145/3803846.3807469">Read the paper &rarr;</a></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="t">Evaluating Train–Test Data Leakage in Automotive Image Datasets</span><span class="venue">IEEE IV 2026</span></summary>
+              <div class="answer">M. A. A. Babu, M. Staron, A. Bálint, D. Durisic, S. K. Pandey (2026). <a href="https://doi.org/10.1109/IV66570.2026.11623865">Read the paper &rarr;</a></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="t">An Investigation of the AUTOSAR Adaptive Platform from an Industry Perspective</span><span class="venue">ICSA 2026</span></summary>
+              <div class="answer">B. Haraldsson, S. Basu, M. Staron, E. Mayer (2026). <a href="https://doi.org/10.1109/ICSA66085.2026.00019">Read the paper &rarr;</a></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="t">Data Leakage in Automotive Perception: Practitioners' Insights</span><span class="venue">CAIN 2026</span></summary>
+              <div class="answer">M. A. A. Babu, S. K. Pandey, D. Durisic, A. Bálint, M. Staron (2026). <a href="https://doi.org/10.1145/3793653.3793775">Read the paper &rarr;</a></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="t">From LLMs to Agents in Programming: The Impact of Providing an LLM with a Compiler</span><span class="venue">SANER 2026</span></summary>
+              <div class="answer">V. Kjellberg, M. Staron, F. Fotrousi (2026). <a href="https://doi.org/10.1109/SANER67736.2026.00021">Read the paper &rarr;</a></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="t">Agentic Pipelines in Embedded Software Engineering: Emerging Practices and Challenges</span><span class="venue">SANER 2026</span></summary>
+              <div class="answer">S. Sun, M. Staron (2026). <a href="https://doi.org/10.1109/SANER67736.2026.00024">Read the paper &rarr;</a></div>
+            </details>
+            <!-- /render:pubs-list -->
+          </div>
         </div>
         <div class="section-head reveal" id="datasets" style="margin-top:96px;margin-bottom:0">
           <span class="eyebrow">Datasets &amp; software</span>
           <h2>Open artefacts</h2>
         </div>
-        <div class="datasets-grid" id="datasets-grid"></div>
+        <div class="datasets-grid" id="datasets-grid">
+          <!-- render:datasets-grid -->
+          <article class="card reveal">
+            <h3>SEEVE – vulnerable C code snippets</h3>
+            <p>Collection of vulnerable C code snippets mapped to CVEs, for security and vulnerability-detection experiments.</p>
+            <a class="more" href="https://github.com/miroslawstaron/seeve">Open on GitHub &rarr;</a>
+          </article>
+          <article class="card reveal">
+            <h3>agenticAI – multi-agent research framework</h3>
+            <p>Framework for multi-agent LLM conversations: code, diagram and requirement generation, and source-code analysis.</p>
+            <a class="more" href="https://github.com/miroslawstaron/agenticAI">Open on GitHub &rarr;</a>
+          </article>
+          <article class="card reveal">
+            <h3>Cybersecurity pattern analysis system</h3>
+            <p>Embeds source code and compares it with reference examples to find security and vulnerability patterns.</p>
+            <a class="more" href="https://github.com/miroslawstaron/cybersecurity_pattern_analysis_system">Open on GitHub &rarr;</a>
+          </article>
+          <article class="card reveal">
+            <h3>Singleton examples</h3>
+            <p>Reference implementations of the Singleton design pattern, used in our studies of LLM design-pattern adherence.</p>
+            <a class="more" href="https://github.com/miroslawstaron/singleton_examples">Open on GitHub &rarr;</a>
+          </article>
+          <article class="card reveal">
+            <h3>Engineering Generative AI-Based Software – companion code</h3>
+            <p>Chapter-by-chapter code and examples for the book on engineering generative-AI software.</p>
+            <a class="more" href="https://github.com/miroslawstaron/engineering_generative_ai_systems">Open on GitHub &rarr;</a>
+          </article>
+          <!-- /render:datasets-grid -->
+        </div>
       </div>
     </section>
 
@@ -217,8 +496,146 @@
           <p>Top software engineering journals and conferences (JUFO level 3, CORE A*/A) and the venues where we regularly publish.</p>
         </div>
         <div class="venue-grid">
-          <div class="venue-card reveal"><h3>Journals</h3><table class="vt"><thead><tr><th>Venue</th><th>JUFO</th><th>CORE</th></tr></thead><tbody id="vj"></tbody></table></div>
-          <div class="venue-card reveal"><h3>Conferences</h3><table class="vt"><thead><tr><th>Venue</th><th>JUFO</th><th>CORE</th></tr></thead><tbody id="vc"></tbody></table></div>
+          <div class="venue-card reveal">
+            <h3>Journals</h3>
+            <table class="vt">
+              <thead><tr><th>Venue</th><th>JUFO</th><th>CORE</th></tr></thead>
+              <tbody id="vj">
+                <!-- render:vj -->
+                <tr>
+                  <td><a href="https://www.computer.org/csdl/journal/ts">TSE</a><small>IEEE Transactions on Software Engineering</small></td>
+                  <td><span class="rank top">3</span></td>
+                  <td><span class="rank top">A*</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://dl.acm.org/journal/tosem">TOSEM</a><small>ACM Transactions on Software Engineering and Methodology</small></td>
+                  <td><span class="rank top">3</span></td>
+                  <td><span class="rank top">A*</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://link.springer.com/journal/10664">EMSE</a><small>Empirical Software Engineering</small></td>
+                  <td><span class="rank top">3</span></td>
+                  <td><span class="rank">A</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://www.sciencedirect.com/journal/information-and-software-technology">IST</a><small>Information and Software Technology</small></td>
+                  <td><span class="rank top">3</span></td>
+                  <td><span class="rank">A</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://www.sciencedirect.com/journal/journal-of-systems-and-software">JSS</a><small>Journal of Systems and Software</small></td>
+                  <td><span class="rank top">3</span></td>
+                  <td><span class="rank">A</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://link.springer.com/journal/10270">SoSyM</a><small>Software and Systems Modeling</small></td>
+                  <td><span class="rank top">3</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://link.springer.com/journal/10515">AUSE</a><small>Automated Software Engineering</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://link.springer.com/journal/11219">SQJ</a><small>Software Quality Journal</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://www.computer.org/csdl/magazine/so">IEEE Software</a><small>IEEE Software</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://www.e-informatyka.pl/">e-Informatica</a><small>e-Informatica Software Engineering Journal</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <!-- /render:vj -->
+              </tbody>
+            </table>
+          </div>
+          <div class="venue-card reveal">
+            <h3>Conferences</h3>
+            <table class="vt">
+              <thead><tr><th>Venue</th><th>JUFO</th><th>CORE</th></tr></thead>
+              <tbody id="vc">
+                <!-- render:vc -->
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/icse">ICSE</a><small>International Conference on Software Engineering</small></td>
+                  <td><span class="rank top">3</span></td>
+                  <td><span class="rank top">A*</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/fse">FSE</a><small>ACM Int. Conference on the Foundations of Software Engineering</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span class="rank top">A*</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/ase">ASE</a><small>IEEE/ACM Int. Conference on Automated Software Engineering</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span class="rank top">A*</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/issta">ISSTA</a><small>Int. Symposium on Software Testing and Analysis</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span class="rank">A</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/esem">ESEM</a><small>Int. Symposium on Empirical Software Engineering and Measurement</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span class="rank">A</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/icsme">ICSME</a><small>Int. Conference on Software Maintenance and Evolution</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span class="rank">A</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/msr">MSR</a><small>Int. Conference on Mining Software Repositories</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span class="rank">A</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/saner">SANER</a><small>Int. Conference on Software Analysis, Evolution and Reengineering</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span class="rank">A</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/icsa">ICSA</a><small>Int. Conference on Software Architecture</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span class="rank">A</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/ecsa">ECSA</a><small>European Conference on Software Architecture</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://dsd-seaa.com/">SEAA</a><small>Euromicro Conference on Software Engineering and Advanced Applications</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/profes">PROFES</a><small>Int. Conference on Product-Focused Software Process Improvement</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/promise">PROMISE</a><small>Int. Conference on Predictive Models and Data Analytics in Software Engineering</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <tr>
+                  <td><a href="https://conf.researchr.org/series/cain">CAIN</a><small>IEEE/ACM Int. Conference on AI Engineering – Software Engineering for AI</small></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                  <td><span style="color:var(--muted)">&ndash;</span></td>
+                </tr>
+                <!-- /render:vc -->
+              </tbody>
+            </table>
+          </div>
         </div>
         <p class="venue-note">Rankings change: check the <a href="https://jfp.csc.fi/en/">JUFO portal</a> and the <a href="https://portal.core.edu.au/conf-ranks/">CORE portal</a>.</p>
 
@@ -228,7 +645,8 @@
             <h2>Conference deadlines</h2>
             <p>Main research-track deadlines for the conferences above. Updated automatically once a month; always check the conference website.</p>
           </div>
-          <div class="venue-card">
+          <noscript><p class="dl-pending">See <a href="https://se-deadlines.github.io/">Software Engineering Conference Deadlines</a> for upcoming submission dates.</p></noscript>
+          <div class="venue-card" id="dl-card" hidden>
             <table class="vt dl">
               <thead><tr><th>Deadline</th><th>Conference</th><th>Track</th><th>Days left</th></tr></thead>
               <tbody id="dl-list"></tbody>
@@ -273,70 +691,12 @@
     </div>
   </footer>
 
-  <script src="content/research.js"></script>
-  <script src="content/news.js"></script>
-  <script src="content/members.js"></script>
-  <script src="content/publications.js"></script>
-  <script src="content/venues.js"></script>
-  <script src="content/stats.js"></script>
   <script src="content/deadlines.js"></script>
   <script>
   (function () {
     function $(id) { return document.getElementById(id); }
     function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
     function fill(id, list, fn) { if ($(id) && list) $(id).innerHTML = list.map(fn).join(""); }
-    var check = '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-    var icons = {
-      "fa-robot": '<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16h6"/>',
-      "fa-car": '<path d="M5 16V12l2-5h10l2 5v4M3 16h18v2H3zM7 19v1M17 19v1M8 13h.01M16 13h.01"/>',
-      "fa-database": '<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/>',
-      "fa-chart-line": '<path d="M4 4v16h16M7 15l4-4 3 3 5-6"/>'
-    };
-    var defIcon = '<circle cx="12" cy="12" r="8"/>';
-
-    $("hero-lead").innerHTML = SEAS_FOCUS;
-    fill("stats", SEAS_STATS, function (st) {
-      var n = st.number === "members" ? SEAS_MEMBERS.length : st.number;
-      return '<div class="stat"><strong data-count="' + esc(n) + '" data-suffix="' + esc(st.suffix || "") + '">' + esc(n) + esc(st.suffix || "") + '</strong><span>' + esc(st.label) + '</span></div>';
-    });
-
-    fill("research-grid", SEAS_RESEARCH, function (r) {
-      return '<article class="card wide reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + (icons[r.icon] || defIcon) + '</svg></div>' +
-        '<h3>' + esc(r.title) + '</h3><p>' + r.summary + '</p>' +
-        '<ul class="problems">' + r.problems.map(function (p) { return '<li>' + check + '<span>' + p + '</span></li>'; }).join("") + '</ul></article>';
-    });
-
-    fill("people-grid", SEAS_MEMBERS, function (m) {
-      var links = [["gu", "University of Gothenburg"], ["chalmers", "Chalmers"], ["web", "Website"], ["scholar", "Google Scholar"]]
-        .filter(function (l) { return m[l[0]]; })
-        .map(function (l) { return '<a class="chip" href="' + esc(m[l[0]]) + '">' + l[1] + '</a>'; }).join("");
-      return '<article class="card person reveal"><img src="' + esc(m.photo) + '" alt="' + esc(m.name) + '" loading="lazy">' +
-        '<div class="body"><h3>' + esc(m.name) + '</h3><div class="role">' + m.role + '</div><p>' + m.bio + '</p>' +
-        (links ? '<div class="chips">' + links + '</div>' : '') + '</div></article>';
-    });
-
-    fill("news-list", SEAS_NEWS.slice(0, SEAS_NEWS_SHOWN), function (n) {
-      return '<figure class="quote reveal"><span class="date">' + esc(n.date) + '</span><h3>' + esc(n.title) + '</h3><p>' + n.text + '</p>' +
-        (n.link ? '<a class="more" href="' + esc(n.link) + '">Read more &rarr;</a>' : '') + '</figure>';
-    });
-
-    fill("pubs-list", SEAS_PUBS.slice(0, SEAS_PUBS_SHOWN), function (p) {
-      return '<details class="faq-item"><summary><span class="t">' + esc(p.title) + '</span><span class="venue">' + esc(p.venue) + '</span></summary>' +
-        '<div class="answer">' + esc(p.authors) + ' (' + esc(p.year) + '). <a href="' + esc(p.link) + '">Read the paper &rarr;</a></div></details>';
-    });
-    fill("pubs-more", SEAS_PUBS_MORE, function (l, i) {
-      return '<a class="btn ' + (i ? 'btn-ghost' : 'btn-primary') + '" href="' + esc(l.url) + '">' + esc(l.label) + '</a>';
-    });
-
-    fill("datasets-grid", SEAS_DATASETS.slice(0, SEAS_DATASETS_SHOWN), function (d) {
-      return '<article class="card reveal"><h3>' + esc(d.title) + '</h3><p>' + d.text + '</p><a class="more" href="' + esc(d.link) + '">Open on GitHub &rarr;</a></article>';
-    });
-
-    function rank(v, topVal) { return v ? '<span class="rank' + (v === topVal ? ' top' : '') + '">' + esc(v) + '</span>' : '<span style="color:var(--muted)">&ndash;</span>'; }
-    function vrow(v) { return '<tr><td><a href="' + esc(v.url) + '">' + esc(v.short) + '</a><small>' + esc(v.name) + '</small></td><td>' + rank(v.jufo, "3") + '</td><td>' + rank(v.core, "A*") + '</td></tr>'; }
-    fill("vj", SEAS_VENUES_JOURNALS, vrow);
-    fill("vc", SEAS_VENUES_CONFERENCES, vrow);
-
     if (typeof SEAS_DEADLINES !== "undefined") {
       var today = new Date(); today.setHours(0, 0, 0, 0);
       var fmt = function (iso) { return new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
@@ -353,6 +713,7 @@
         .filter(function (p, i, a) { return !have[p.conf] && a.findIndex(function (q) { return q.conf === p.conf; }) === i; });
       if (pend.length) $("dl-pending").innerHTML = 'Next deadline not announced yet: ' + pend.map(function (p) { return '<a href="' + esc(p.url) + '">' + esc(p.conf) + '</a>'; }).join(", ") + '.';
       $("dl-updated").innerHTML = 'Last updated ' + fmt(SEAS_DEADLINES_UPDATED) + ' from <a href="https://se-deadlines.github.io/">se-deadlines.github.io</a>.';
+      $("dl-card").hidden = false;
     }
   })();
   </script>
