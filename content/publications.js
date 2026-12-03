@@ -8,12 +8,18 @@
 var SEAS_PUBS_SHOWN = 10;
 
 var SEAS_PUBS = [
+  { year: 2026, title: "Developing a Roadmap to an AI-First Organization: A Case Study in Embedded Software Development",
+    authors: "V. Kjellberg, S. Basu, S. Sun, F. Fotrousi, M. Staron",
+    venue: "PROFES 2026", link: "https://doi.org/10.1007/978-3-032-45954-1_2" },
+  { year: 2026, title: "Who Changed the AI Agent’s Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines",
+    authors: "M. Staron",
+    venue: "PROFES 2026", link: "https://doi.org/10.1007/978-3-032-45954-1_9" },
+  { year: 2026, title: "Managing User Feedback in Dynamic Scenarios: An Empirically Grounded Reference Model",
+    authors: "H. Sheikholeslami, H. Sui, F. Fotrousi",
+    venue: "PROFES 2026", link: "https://doi.org/10.1007/978-3-032-45954-1_26" },
   { year: 2026, title: "A Nightly Feedback-Driven Strategy for Quality Control in Safety-Critical Software Development",
     authors: "S. Sun, P. Nemeth, S. Johansson, T. Wiik, D. Friberg, F. Fotrousi, M. Staron",
     venue: "ESEM 2026", link: "https://doi.org/10.4230/LIPIcs.ESEM.2026.81" },
-  { year: 2026, title: "Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development",
-    authors: "V. Kjellberg, S. Basu, S. Sun, F. Fotrousi, M. Staron",
-    venue: "arXiv preprint", link: "https://arxiv.org/abs/2609.30863" },
   { year: 2026, title: "Security in a Workflow: Exploring Role-Based Agentic Architectures for Vulnerability Handling",
     authors: "S. Basu, M. Staron",
     venue: "SEAA 2026", link: "https://doi.org/10.1007/978-3-032-36587-3_30" },
