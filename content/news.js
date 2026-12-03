@@ -13,6 +13,24 @@ var SEAS_NEWS_SHOWN = 6;
 
 var SEAS_NEWS = [
   {
+    date: "4 Dec 2026",
+    title: "Rakhshanda Jabeen’s doctoral defence",
+    text: "Rakhshanda Jabeen defends her thesis on graph learning for software architecture at 09:15 in room D1136 at Linnaeus University in Växjö. Miroslaw Staron serves on the examining committee.",
+    link: "https://www.lnu.se/en/meet-linnaeus-university/current/events/2026/Computer-and-Information-Science-Rakhshanda-Jabeen/"
+  },
+  {
+    date: "30 Nov–2 Dec 2026",
+    title: "Three SEAS papers at PROFES 2026",
+    text: "SEAS members contributed three research papers in Karlskrona. They covered planning AI adoption in embedded software, how AI coding agents change their permissions in CI/CD, and a reference model for managing user feedback as circumstances change.",
+    link: "https://conf.researchr.org/program/profes-2026/program-profes-2026/"
+  },
+  {
+    date: "19 Nov 2026",
+    title: "Software Center workshop on agentic AI",
+    text: "Miroslaw Staron organized a workshop on agentic AI adoption and measurement at Lindholmen Conference Centre in Gothenburg. The agenda included his update on agentic AI and Wilhelm Meding’s talk on using AI to build a 5G network simulator.",
+    link: "https://www.software-center.se/event/ai-engineering-theme-3-non-reporting-workshop/"
+  },
+  {
     date: "November 2026",
     title: "New SEAS group website",
     text: "Welcome to the new home of the Software Engineering for Automotive and Embedded Systems (SEAS) group at Chalmers and the University of Gothenburg.",
